@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff9f2">
+  <meta name="description" content="Una piccola sorpresa di compleanno.">
+  <title>Una sorpresa per te 🎀</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <div class="floating-decor" aria-hidden="true">
+    <span>♡</span><span>✦</span><span>୨୧</span><span>♡</span><span>✧</span>
+  </div>
+
+  <main class="app-shell">
+    <header class="topbar">
+      <div class="brand"><span class="brand-bow">୨୧</span><span>una sorpresa per te</span></div>
+      <div class="progress" aria-label="Avanzamento del percorso"><span id="progressFill"></span></div>
+    </header>
+
+    <section class="screen active" id="screen-1" aria-labelledby="welcome-title">
+      <div class="illustration gift-illustration" aria-hidden="true">
+        <span class="sparkle sparkle-a">✦</span><span class="sparkle sparkle-b">✧</span>
+        <div class="gift-box"><div class="gift-lid"></div><div class="gift-ribbon"></div><div class="gift-bow">୨୧</div></div>
+        <span class="tiny-heart">♡</span>
+      </div>
+      <p class="eyebrow">una piccola sorpresa ti aspetta</p>
+      <h1 id="welcome-title">🎉 Ehi, tu!</h1>
+      <p class="body-copy">Oggi è un giorno speciale e qualcuno ha pensato di prepararti una piccola sorpresa.</p>
+      <p class="body-copy">Prima di scoprire di cosa si tratta, però, dovrai superare una piccola prova...</p>
+      <div class="password-hint"><span>🤔</span><span>La parola chiave è la prima cosa che ti viene in mente.</span></div>
+      <form id="passwordForm" class="password-form">
+        <label class="sr-only" for="passwordInput">La tua parola segreta</label>
+        <input id="passwordInput" type="text" placeholder="Scrivi qui la tua parola segreta..." autocomplete="off">
+        <button class="primary-button" type="submit">Conferma <span>→</span></button>
+      </form>
+      <p class="micro-copy">Psst... non pensarci troppo 😉</p>
+    </section>
+
+    <section class="screen" id="screen-2" aria-labelledby="wishes-title">
+      <div class="illustration cake-illustration" aria-hidden="true"><span>🧁</span><i>✦</i><b>♡</b></div>
+      <p class="eyebrow">livello 1 superato</p>
+      <h1 id="wishes-title">🥳 Complimenti, hai indovinato!</h1>
+      <p class="body-copy">Aspetta... pensavi davvero che ci fosse una parola da indovinare?</p>
+      <p class="body-copy">Beh, in ogni caso, hai superato brillantemente la prima prova!</p>
+      <div class="love-note">
+        <span class="note-heart">♥</span>
+        <p>Tanti auguri alla mia piccola bimba scontrosa e arrabbiata! <span class="white-heart" aria-label="cuore bianco">🤍</span></p>
+        <span class="note-sparkle">✧</span>
+      </div>
+      <p class="body-copy">Ti auguro una giornata bellissima, piena di sorrisi, felicità e, soprattutto, tante cose belle.</p>
+      <button class="primary-button next-button" data-next="3">Continuiamo <span>→</span></button>
+    </section>
+
+    <section class="screen" id="screen-3" aria-labelledby="rules-title">
+      <div class="illustration rules-illustration" aria-hidden="true">📋<span>✦</span></div>
+      <p class="eyebrow">piccolo regolamento ufficiale</p>
+      <h1 id="rules-title">Prima di procedere...</h1>
+      <p class="body-copy">...qualche piccola regola da tenere a mente:</p>
+      <div class="rules-card">
+        <div class="rule"><span class="rule-number">01</span><span>Non puoi lamentarti del regalo.</span><span class="rule-icon">🙃</span></div>
+        <div class="rule"><span class="rule-number">02</span><span>Non puoi chiedere un rimborso.</span><span class="rule-icon">🚫</span></div>
+        <div class="rule"><span class="rule-number">03</span><span>Hai il diritto di scegliere ciò che preferisci.</span><span class="rule-icon">💗</span></div>
+        <div class="rule"><span class="rule-number">04</span><span>Una volta effettuata la scelta, non si torna indietro!</span><span class="rule-icon">🔒</span></div>
+      </div>
+      <p class="teasing-copy">Tutto chiaro? Non vorrai mica iniziare a fare storie proprio oggi!</p>
+      <button class="primary-button next-button" data-next="4">Ho capito, procediamo! <span>→</span></button>
+    </section>
+
+    <section class="screen" id="screen-4" aria-labelledby="almost-title">
+      <div class="illustration big-gift" id="bigGift" aria-hidden="true">
+        <span class="gift-sparkle left">✦</span><span class="gift-sparkle right">✧</span>
+        <div class="big-gift-box"><div class="big-lid"></div><div class="big-ribbon"></div><div class="big-bow">୨୧</div></div>
+        <span class="gift-heart">♡</span>
+      </div>
+      <p class="eyebrow">rullo di tamburi...</p>
+      <h1 id="almost-title">Ci siamo quasi...</h1>
+      <p class="body-copy">Ho pensato a diverse possibilità, ma siccome il tempo stringeva ho deciso di lasciare a te l'ultima parola.</p>
+      <p class="body-copy">Sei pronta a scoprire cosa ti ho preparato?</p>
+      <button class="primary-button" id="revealButton">Fammi vedere! 🎁</button>
+    </section>
+
+    <section class="screen" id="screen-5" aria-labelledby="choice-title">
+      <div class="illustration food-illustration" aria-hidden="true">🍽️<span>♡</span></div>
+      <p class="eyebrow">la decisione è nelle tue mani</p>
+      <h1 id="choice-title">È arrivato il momento di scegliere!</h1>
+      <p class="body-copy">Per il tuo compleanno ho deciso di offrirti una cena a tua scelta. Adesso tocca a te decidere dove andare!</p>
+      <div class="choice-status" id="choiceStatus">Quando sei pronta, premi mostra... ✨</div>
+      <button class="primary-button show-choices-button" id="showChoicesButton" type="button">Mostra ✨</button>
+      <div class="choices-grid is-hidden" id="choicesGrid" aria-label="Scegli una sola opzione">
+        <button class="choice-card" type="button" data-choice="Sushi"><span class="choice-emoji">🍣</span><span>Sushi</span></button>
+        <button class="choice-card" type="button" data-choice="Carne"><span class="choice-emoji">🥩</span><span>Carne</span></button>
+        <button class="choice-card" type="button" data-choice="Messicano"><span class="choice-emoji">🌮</span><span>Messicano</span></button>
+        <button class="choice-card" type="button" data-choice="Pizza"><span class="choice-emoji">🍕</span><span>Pizza</span></button>
+        <button class="choice-card" type="button" data-choice="Pesce"><span class="choice-emoji">🐟</span><span>Pesce</span></button>
+        <button class="choice-card" type="button" data-choice="Hamburger"><span class="choice-emoji">🍔</span><span>Hamburger</span></button>
+        <button class="choice-card" type="button" data-choice="Cucina hawaiana"><span class="choice-emoji">🍜</span><span>Cucina hawaiana</span></button>
+        <button class="choice-card" type="button" data-choice="Aperitivo"><span class="choice-emoji">🥂</span><span>Aperitivo</span></button>
+        <button class="choice-card wildcard" type="button" data-choice="Scegli tu!"><span class="choice-emoji">🤷‍♀️</span><span>Scegli tu!</span></button>
+      </div>
+      <button class="primary-button confirm-button is-hidden" id="confirmChoice" disabled>Conferma la mia scelta <span>♡</span></button>
+      <p class="micro-copy is-hidden" id="choiceFootnote">Attenzione: scelta vincolante, come da regolamento! 😌</p>
+    </section>
+
+    <section class="screen" id="screen-6" aria-labelledby="end-title">
+      <div class="celebration" aria-hidden="true" id="confetti"></div>
+      <div class="illustration end-illustration" aria-hidden="true">🎉<span>♡</span><b>✦</b></div>
+      <p class="eyebrow">missione compiuta</p>
+      <h1 id="end-title">Hai scelto:</h1>
+      <div class="selected-result" id="selectedResult">
+        <span class="result-emoji" id="resultEmoji">🎁</span>
+        <span class="result-name" id="resultName">Il tuo regalo</span>
+      </div>
+    </section>
+
+    <footer class="footer"><span>fatto con</span> <span class="footer-heart">♥</span> <span>per te</span></footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
